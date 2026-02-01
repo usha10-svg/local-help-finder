@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Ramesh Kumar",
+    "service": "Plumber",
+    "area": "Delhi",
+    "phone": "9876543210"
+  },
+  {
+    "name": "Amit Verma",
+    "service": "Electrician",
+    "area": "Noida",
+    "phone": "9123456789"
+  },
+  {
+    "name": "Neha Sharma",
+    "service": "Tutor",
+    "area": "Delhi",
+    "phone": "9012345678"
+  },
+  {
+    "name": "Suresh Yadav",
+    "service": "Driver",
+    "area": "Gurgaon",
+    "phone": "9988776655"
+  }
+]
